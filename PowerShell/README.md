@@ -1,30 +1,23 @@
-# Learning PowerShell
+<div align="center">
 
-My first PowerShell scripts, made while learning with an AI assistant as a tutor.
-Each project has its own folder and README explaining how to run it and what I learned.
-For projects written without any AI help, see my [Projects](https://github.com/Tisheaanna/Projects) repository.
+# 🌐 Learning Web Development
 
-## Projects
+*My first websites in HTML, CSS and JavaScript*
 
-| Project | What it does | Concepts |
-|---|---|---|
-| [Simple calculator](simple-calculator/) | Asks for two numbers and an operation, then shows the result | Read-Host, [int] conversion, if / elseif / else, Write-Host |
+</div>
 
-## How to run a script
+---
 
-Open PowerShell in the project folder, then run:
+| | Project | What it does | Try it |
+|---|---|---|---|
+| 🎮 | [My Learning Platform](Project1/) | A pink pixel-art quiz to practice IT and networking | [▶️ Play](https://tisheaanna.github.io/Learning/WebDev/Project1/) |
 
-    .\calculator.ps1
+## 🎨 Built with
 
-If Windows blocks the script, allow local scripts for your user account only:
+HTML for the structure, CSS for the pixel-art style, JavaScript for the quiz logic.
 
-    Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+<div align="center">
 
-## What's next
+[⬅️ Back to all learning projects](../)
 
-PowerShell is the main tool for Windows system administration, which is what I work with
-in my work-study program. Next scripts will cover Active Directory tasks in a test lab.
-
-## Author
-
-Made by Anna, BTS SIO student 💗
+</div>
